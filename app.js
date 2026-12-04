@@ -170,4 +170,326 @@
 // }
 // console.log(alternateCaseString);
 
-// ==========================================================================================
+
+// 22. Remove Duplicate Words
+// Given a sentence, remove any repeated words (case-insensitive).
+// let sentence = "Hello world hello JavaScript WORLD";
+
+// let words = sentence.split(" ");
+// let result = [];
+
+// for (let i = 0; i < words.length; i++) {
+
+//     if (result.join(" ").toLowerCase().indexOf(words[i].toLowerCase()) === -1) {
+//         result.push(words[i]);
+//     }
+// }
+
+// console.log(result.join(" "));
+
+
+// 23. Mask Email Address
+// Convert an email like john.doe@example.com to j***@example.com.
+
+// let email = "john.doe@example.com";
+
+// let position = email.indexOf("@");
+
+// let result = email.charAt(0) + "***" + email.slice(position);
+
+// console.log(result);// Output: "j***@example.com"
+
+// 24. Find Most Frequent Word
+// Return the word that appears most frequently in a paragraph.
+// let paragraph = "JavaScript is a good programming language. JavaScript is versatile. I like JavaScript.";
+
+
+// let words = paragraph.toLowerCase().split(" ");
+
+// let mostFrequent = "";
+// let maxCount = 0;
+
+// for (let i = 0; i < words.length; i++) {
+
+//     let count = 0;
+
+//     for (let j = 0; j < words.length; j++) {
+
+//         if (words[i] === words[j]) {
+//             count++;
+//         }
+//     }
+
+//     if (count > maxCount) {
+//         maxCount = count;
+//         mostFrequent = words[i];
+//     }
+// }
+
+// console.log(mostFrequent);
+
+
+// 25. Abbreviate a Full Name
+// Given John Ronald Reuel Tolkien, return J.R.R.T. using split, charAt, and
+// toUpperCase.
+
+// let fullName = "John Ronald Reuel Tolkien";
+
+// let nameParts = fullName.split(" ");
+// let abbreviatedName = "";
+// for (let i = 0; i < nameParts.length; i++) {
+//     abbreviatedName += nameParts[i].charAt(0).toUpperCase() + ".";
+// }
+
+// console.log(abbreviatedName); // Output: "J.R.R.T."
+
+
+// 26. Check if Anagram
+// Write a function that checks whether two strings are anagrams (same letters, differentorder).
+// let str1 = "listen";
+// let str2 = "silent";
+// let isAnagram = str1.split("").sort().join("") === str2.split("").sort().join("");
+// console.log(isAnagram); // Output: true
+
+// 27. Find All Word Positions
+// Return all indices where a specific word occurs in a string (case-insensitive).
+// let sentence = "JavaScript is a good programming language. JavaScript is versatile. I like JavaScript.";
+// let wordToFind = "JavaScript";
+// let indices = [];
+// let lowerSentence = sentence.toLowerCase();
+// let lowerWordToFind = wordToFind.toLowerCase();
+// let index = lowerSentence.indexOf(lowerWordToFind);
+// console.log(index);
+// while (index !== -1) {
+//     indices.push(index);
+//     index = lowerSentence.indexOf(lowerWordToFind, index + 1);
+// }
+
+// 28. Reverse Each Word
+// Given a sentence, reverse each word individually but keep them in the same order.
+// let sentence = "JavaScript is a good programming language.";
+// let words = sentence.split(" ");
+// let reversedWords = words.map(word => word.split("").reverse().join(""));
+// let reversedSentence = reversedWords.join(" ");
+// console.log(reversedSentence); // Output: "tpircSavaJ si a doog gnimmargorp .egaugnal"
+
+
+// 29. Smart Word Wrap
+// Break a sentence into lines of a given character limit, wrapping on spaces (not in the
+// middle of a word).
+// let sentence = "JavaScript is a versatile programming language that can be used for both front-end and back-end development.";
+// let limit = 30;
+// let words = sentence.split(" ");
+// let lines = [];
+// let currentLine = "";
+// let i = 0;
+// while (i < words.length) {
+//     if ((currentLine + words[i]).length <= limit) {
+//         currentLine += words[i] + " ";
+//     } else {
+//         lines.push(currentLine.trim());
+//         currentLine = words[i] + " ";
+//     }
+//     i++;
+// }
+// lines.push(currentLine.trim());
+
+
+
+// 30. Find Longest Word
+// Find and return the longest word in a sentence.
+// let sentence = "JavaScript is a versatile programming language.";
+// let words = sentence.split(" ");
+// let longestWord = "";
+
+// for (let i = 0; i < words.length; i++) {
+//     if (words[i].length > longestWord.length) {
+//         longestWord = words[i];
+//     }
+// }
+// console.log(longestWord); // Output: "programming"
+
+
+// 31. Censor Multiple Bad Words
+// Given a list of bad words, replace each with "***" in a paragraph using replaceAll
+// and a loop.
+
+// let paragraph = "This is a bad and stupid example. Bad things are bad.";
+
+// let badWords = ["bad", "stupid"];
+
+// for (let i = 0; i < badWords.length; i++) {
+//     paragraph = paragraph.replaceAll(badWords[i], "***");
+// }
+
+// console.log(paragraph); // Output: "This is a *** and *** example. *** things are ***."
+
+
+
+// 32. Detect Repeated Characters
+// Return all characters that appear more than once in a string.
+
+// let word = "programming";
+// let repeated = "";
+
+// for (let i = 0; i < word.length; i++) {
+
+//     if (word.indexOf(word[i]) !== word.lastIndexOf(word[i]) &&
+//         repeated.indexOf(word[i]) === -1) {
+
+//         repeated += word[i] + " ";
+//     }
+// }
+
+// console.log(repeated);
+
+
+// 33. Compress Repeating Characters
+// Convert "aaabbbcc" to "a3b3c2".
+
+// let input = "aaabbbcc";
+// let compressed = "";
+// let count = 1;
+
+// for (let i = 0; i < input.length; i++) {
+//     if (input[i] === input[i + 1]) {
+//         count++;
+//     } else {
+//         compressed += input[i] + count;
+//         count = 1;
+//     }
+// }
+
+// console.log(compressed); // Output: "a3b3c2"
+
+
+// 34. Check Password Strength
+// Create a function that checks if a password string meets criteria (min 8 chars, contains
+// number, uppercase, lowercase).
+
+// function checkPassword(password) {
+
+//     let hasNumber = false;
+//     let hasUppercase = false;
+//     let hasLowercase = false;
+
+//     for (let i = 0; i < password.length; i++) {
+
+//         if (password[i] >= "0" && password[i] <= "9") {
+//             hasNumber = true;
+//         }
+
+//         if (password[i] >= "A" && password[i] <= "Z") {
+//             hasUppercase = true;
+//         }
+
+//         if (password[i] >= "a" && password[i] <= "z") {
+//             hasLowercase = true;
+//         }
+//     }
+
+//     if (password.length >= 8 && hasNumber && hasUppercase && hasLowercase) {
+//         return "Strong Password";
+//     } else {
+//         return "Weak Password";
+//     }
+// }
+
+// console.log(checkPassword("Mustafa123"));
+
+
+// 35. Extract Hashtags
+// From a social media post, extract all words starting with #.
+
+// let post = "Loving the #sunshine and #beach vibes! #vacation #fun";
+
+// let words = post.split(" ");
+// let hashtags = [];
+
+// for (let i = 0; i < words.length; i++) {
+//     if (words[i].startsWith("#")) {
+//         hashtags.push(words[i]);
+//     }
+// }
+
+// console.log(hashtags); // Output: ["#sunshine", "#beach", "#vacation", "#fun"]
+
+
+
+// 36. CamelCase Converter
+// Convert a sentence like "make this camel case" to "makeThisCamelCase".
+
+// let sentence = "make this camel case";
+// let words = sentence.split(" ");
+// let camelCase = words[0].toLowerCase();
+
+// for (let i = 1; i < words.length; i++) {
+//     camelCase += words[i].charAt(0).toUpperCase() + words[i].slice(1);
+// }
+// console.log(camelCase); // Output: "makeThisCamelCase"
+
+
+// 37. Parse CSV Line
+// Given a CSV string like "name,age,email", return an array of values.
+// let csvLine = "name,age,email";
+// let values = csvLine.split(",");
+// console.log(values); // Output: ["name", "age", "email"]
+
+
+// 38. Custom Split Without Using split()
+// Write a function that splits a string by a space character without using .split().
+
+// let sentence = "JavaScript is a versatile programming language.";
+// let words = [];
+// let currentWord = "";
+// for (let i = 0; i < sentence.length; i++) {
+//     if (sentence[i] !== " ") {
+//         currentWord += sentence[i];
+//     } else {
+//         words.push(currentWord);
+//         currentWord = "";
+//     }
+// }
+// words.push(currentWord);
+
+// console.log(words); // Output: ["JavaScript", "is", "a", "versatile", "programming", "language."]
+
+
+// 39. Format Phone Number
+// Given a 10-digit string like "1234567890", return it in the format (123) 456-7890.
+
+// let phoneNumber = "1234567890";
+// let formattedNumber = `(${phoneNumber.slice(0, 3)}) ${phoneNumber.slice(3, 6)}-${phoneNumber.slice(6)}`;
+// console.log(formattedNumber); // Output: "(123) 456-7890"
+
+// 40. Detect Palindromes in Sentence
+// Return all palindromic words in a sentence (e.g., "madam is at civic center" →
+// ["madam", "civic"]).
+
+// let sentence = "madam is at civic center";
+// let words = sentence.split(" ");
+// let palindromes = [];
+
+// for (let i = 0; i < words.length; i++) {
+//     let word = words[i];
+//     let reversedWord = word.split("").reverse().join("");
+//     if (word === reversedWord) {
+//         palindromes.push(word);
+//     }
+// }
+// console.log(palindromes); // Output: ["madam", "civic"]
+
+
+
+
+// ================================================================================
+
+
+
+// ==============================================🔢 JavaScript Number Problems=========================================
+
+
+
+
+
+// =======================================================================================================================
