@@ -488,8 +488,108 @@
 
 // ==============================================🔢 JavaScript Number Problems=========================================
 
+// 1. Round a Number
+// Round the number 4.7 using Math.round().
+
+// console.log(Math.round(4.7)); // Output: 5
+
+
+// 2. Ceil a Decimal
+// Use Math.ceil() to round 5.3 up to the next whole number.
+// console.log(Math.ceil(5.3)); // Output: 6
+
+
+// 3. Floor a Decimal
+// Use Math.floor() to round 8.9 down to the previous whole number.
+// console.log(Math.floor(8.9)); // Output: 8
+
+// 4. Generate a Random Number (0–1)
+// Create a function that returns a random number between 0 and 1 using
+// Math.random().
+// console.log(Math.random()); // Output: A random number between 0 and 1
+
+// 5. Random Integer (0–9)
+// Generate a random whole number between 0 and 9.
+// console.log(Math.floor(Math.random() * 10)); // Output: A random integer between 0 and 9
+
+// 6. Random Integer (1–100)
+// Generate a random integer between 1 and 100.
+// console.log(Math.floor(Math.random() * 100) + 1); // Output: A random integer between 1 and 100
+
+// 7. Convert String to Integer
+// Use parseInt() to convert the string "42" into a number.
+// console.log(parseInt("42")); // Output: 42
+
+// 8. Convert String to Float
+// Use parseFloat() to convert "3.14159" into a floating point number.
+// console.log(parseFloat("3.14159")); // Output: 3.14159
+
+// 9. Round User Input
+// Take a number from a form input, round it, and display the result on the page.
+
+// const userInput = prompt("Enter a number:");
+// const roundedNumber = Math.round(parseFloat(userInput));
+// console.log(`Rounded number: ${roundedNumber}`); // Output: Rounded number: <rounded value>
+
+// 10. Dice Simulator
+// Simulate a 6-sided dice roll (returns a number between 1 and 6).
+// console.log(Math.floor(Math.random() * 6) + 1); // Output: A random integer between 1 and 6
+
+// 11. Temperature Rounding
+// Round a temperature value (e.g., 36.6) to the nearest integer using Math.round().
+// console.log(Math.round(36.6)); // Output: 37
+
+// 12. Ceil Shopping Price
+// If the product price is $9.25, use Math.ceil() to charge the user $10.
+// console.log(Math.ceil(9.25)); // Output: 10
 
 
 
+// 13. Parse and Add
+// Convert two string numbers like "10" and "5.5" using parseInt() and
+// parseFloat() and add them.
+// console.log(parseInt("10") + parseFloat("5.5")); // Output: 15.5
 
+// 14. Random Even Number (2–20)
+// Generate a random even number between 2 and 20.
+// const randomEven = Math.floor(Math.random() * 10) * 2 + 2;
+// console.log(randomEven); // Output: A random even integer between 2 and 20
+
+// 15. Check if Parsed Value is a Number
+// Write a function that checks if parseInt(input) is a valid number (not NaN).
+// function isValidNumber(input) {
+//   const parsed = parseInt(input);
+//   return !isNaN(parsed);
+// }
+// console.log(isValidNumber("42")); // Output: true
+// console.log(isValidNumber("not a number")); // Output: false
+
+// 16. Round All Prices in Array
+// Given an array of prices with decimals, return a new array with all prices rounded.
+// let prices = [9.99, 14.49, 3.75, 20.99];
+// let roundedPrices = prices.map(price => Math.round(price));
+// console.log(roundedPrices); // Output: [10, 14, 4, 21]
+
+// 17. Simulate Coin Toss
+// Use Math.random() to simulate a coin toss that returns "Heads" or "Tails".
+// const coinToss = Math.random() < 0.5 ? "Heads" : "Tails";
+// console.log(coinToss); // Output: "Heads" or "Tails"
+
+// 18. Random Integer within Range (Min–Max)
+// Create a function that returns a random integer between any two numbers (inclusive).
+// function getRandomInteger(min, max) {
+//   return Math.floor(Math.random() * (max - min + 1)) + min;
+// }
+// console.log(getRandomInteger(2, 20)); // Output: A random integer between 2 and 20
+
+// 19. Extract Number from Text
+// Use parseFloat() to extract the number from "Total: 45.90 USD".
+
+// const total = parseFloat("Total: 45.90 USD".split(": ")[1]);
+
+// 20. Round to Nearest 0.5
+// Given a decimal number, round it to the nearest 0.5 (e.g., 4.3 → 4.5, 4.1 → 4.0).
+// let num = 4.3;
+
+// console.log(Math.round(num * 2) / 2);
 // =======================================================================================================================
